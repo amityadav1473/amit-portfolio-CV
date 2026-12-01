@@ -34,9 +34,9 @@ const Home = () => {
           </a>
 
           <a
-            href="public/assets/amit MERN STACK DEVELOPER-1.pdf"
+            href="public/assets/amit MERN STACK DEVELOPER-2.pdf"
             className="btn-secondary"
-            download="amit MERN STACK DEVELOPER-1.pdf"
+            download="amit MERN STACK DEVELOPER-2.pdf"
           >
             Download Resume <FaDownload />
           </a>
