@@ -1,0 +1,175 @@
+
+.projects {
+  padding: 100px 8%;
+  background: #0b1120;
+  color: #ffffff;
+}
+
+.projects-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.projects-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.projects-subtitle {
+  color: #c5a77d;
+  font-size: 14px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.projects-heading h2 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.projects-heading h2 span {
+  color: #c5a77d;
+}
+
+.projects-heading p {
+  color: #aab3c5;
+  font-size: 16px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.project-card {
+  background: #151e30;
+  border: 1px solid #263249;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  border-color: #c5a77d;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.project-image {
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.08);
+}
+
+.project-content {
+  padding: 25px;
+}
+
+.project-content h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.project-content p {
+  color: #aab3c5;
+  line-height: 1.7;
+  font-size: 14px;
+  min-height: 70px;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.project-tech span {
+  background: #263249;
+  color: #c5a77d;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.project-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.project-buttons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.live-btn {
+  background: #c5a77d;
+  color: #111827;
+}
+
+.live-btn:hover {
+  background: #ffffff;
+}
+
+.github-btn {
+  border: 1px solid #c5a77d;
+  color: #c5a77d;
+}
+
+.github-btn:hover {
+  background: #c5a77d;
+  color: #111827;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+  .projects {
+    padding: 70px 5%;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-heading h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-image {
+    height: 180px;
+  }
+
+  .project-content {
+    padding: 18px;
+  }
+
+  .project-buttons a {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
